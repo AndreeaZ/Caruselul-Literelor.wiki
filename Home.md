@@ -17,3 +17,9 @@ Cuvintele au cel puțin 4 litere, iar restricțiile privind formarea lor se găs
 ### Desfășurarea jocului
 
 Funcționalitatea jocului va fi testată de către un utilizator fizic, care folosind interfața grafică, va trebui sa formeze cât mai multe cuvinte valide cu cele 9 litere apărute random la fiecare rundă. El va obține punctajul in funcție de numărul de cuvinte valide si de lungimea acestora.
+
+### Detalii implementare
+
+Limbaje de programare: JavaScript și HTML.
+IDE: Microsoft Visual Studio 2015
+
