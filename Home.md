@@ -2,14 +2,18 @@
 
 ### Roluri:
 
-* Raluca Butacu - Team Leader
-* Luiza Patru - Dezvoltator
+* Raluca Buțacu - Team Leader
+* Luiza Pătru - Dezvoltator
 * Andreea Popescu - Tester
-* Andreea Zorila - Analist
+* Andreea Zorilă - Analist
 
-### Prezentare generala proiect
+### Prezentare generală proiect
 
-Cerinta: http://elf.cs.pub.ro/mps/wiki/proiect/proiect-1
+Cerință: http://elf.cs.pub.ro/mps/wiki/proiect/proiect-1
 
-Proiectul consta in realizarea unui joc in care avem la dispozitie 9 zaruri, cu cate 6 fete, fiecare fata avand o litera din alfabet. Zarurile sunt amestecate, iar din cele 9 litere rezultate vom putea sa formam cuvinte din limba romana, intr-un anumit interval de timp. 
-Cuvintele au cel putin 4 litere, iar restrictiile privind formarea lor se gasesc in cerinta.
+Proiectul constă în realizarea unui joc în care avem la dispoziție 9 zaruri, cu câte 6 fete, fiecare față având o literă din alfabet. Zarurile sunt amestecate, iar din cele 9 litere rezultate vom putea să formăm cuvinte din limba română, într-un anumit interval de timp. 
+Cuvintele au cel puțin 4 litere, iar restricțiile privind formarea lor se găsesc în cerință.
+
+### Desfășurarea jocului
+
+Funcționalitatea jocului va fi testată de către un utilizator fizic, care folosind interfața grafică, va trebui sa formeze cât mai multe cuvinte valide cu cele 9 litere apărute random la fiecare rundă. El va obține punctajul in funcție de numărul de cuvinte valide si de lungimea acestora.
