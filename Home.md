@@ -21,5 +21,6 @@ Funcționalitatea jocului va fi testată de către un utilizator fizic, care fol
 ### Detalii implementare
 
 Limbaje de programare: JavaScript și HTML.
+
 IDE: Microsoft Visual Studio 2015
 
