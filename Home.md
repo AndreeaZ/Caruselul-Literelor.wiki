@@ -24,3 +24,6 @@ _Limbaje de programare_: JavaScript și HTML.
 
 _IDE_: Microsoft Visual Studio 2015
 
+### Document SDD
+
+https://drive.google.com/open?id=0B6Ga9yoddcm2YXVpQ3Z0eEVIWjA
