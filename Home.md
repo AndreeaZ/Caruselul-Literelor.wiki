@@ -3,9 +3,10 @@
 ### Roluri:
 
 * Raluca Buțacu - Team Leader
+* Nicolae Cudlenco - Tester
 * Luiza Pătru - Dezvoltator
-* Andreea Popescu - Tester
-* Andreea Zorilă - Analist
+* Andreea Popescu - Business Analyst
+* Andreea Zorilă - Project Manager
 
 ### Prezentare generală proiect
 
