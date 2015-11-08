@@ -36,5 +36,3 @@ https://drive.google.com/drive/folders/0B6Ga9yoddcm2YXVpQ3Z0eEVIWjA
 ### Grafic Gantt
 
 ![](https://github.com/AndreeaZ/Caruselul-Literelor/blob/master/GraficGantt.png)
-
-![](https://raw.githubusercontent.com/AndreeaZ/Caruselul-Literelor/master/GraficGantt.png)
