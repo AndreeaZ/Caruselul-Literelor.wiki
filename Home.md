@@ -33,3 +33,4 @@ https://drive.google.com/open?id=0B6Ga9yoddcm2YXVpQ3Z0eEVIWjA
 
 https://drive.google.com/drive/folders/0B6Ga9yoddcm2YXVpQ3Z0eEVIWjA
 
+![](https://github.com/AndreeaZ/Caruselul-Literelor/blob/master/GraficGantt.png)
