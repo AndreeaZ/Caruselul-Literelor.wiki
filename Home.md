@@ -28,10 +28,7 @@ Ideea este să folosim 9 vectori cu anumite litere, (mentionate si pe site-ul de
 Realizarea proiectului constă în implementarea câtorva funcţii, spre exemplu: 
      o funcţie de generare de litere random cu care să se formeze cuvinte, 
      o funcţtie de verificare a cuvintelor (care practic parsează inputul primit de la jucatorul real şi verifică daca anumite variabile sunt sau nu setate, şi în funcţie de modificarea acestora decide dacă un cuvant este sau nu în conformitate cu cerinţele),
-     o functie prin care verificam valliditatea cuvintelor parsate, folosindu-ne de metoda GET, interogând astfel dicţionarul explicativ al limbiii române.
-       Pe parcursul acestei etape, trebuie avut în vedere si transformarea cuvintelor, şi anume, atunci când un       
-       jucător introduce un cuvant care conţine diacritice, pe feţele zarurilor vor apărea litere fără diactice,  
-       şi deci este nevoie de corelarea acestor informaţii şi de sincronizarea cuvintelor.
+     o functie prin care verificam valliditatea cuvintelor parsate, folosindu-ne de metoda GET, interogând astfel dicţionarul explicativ al limbiii române. Pe parcursul acestei etape, trebuie avut în vedere si transformarea cuvintelor, şi anume, atunci când un jucător introduce un cuvant care conţine diacritice, pe feţele zarurilor vor apărea litere fără diactice, şi deci este nevoie de corelarea acestor informaţii şi de sincronizarea cuvintelor.
 
 
 _Limbaje de programare_: JavaScript și HTML.
