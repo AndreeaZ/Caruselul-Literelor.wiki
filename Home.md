@@ -21,9 +21,9 @@ Funcționalitatea jocului va fi testată de către un utilizator fizic, care fol
 
 ### Detalii implementare
 
-Am creat practiv doua fisiere, unul de tip .js şi un altul de tip .html, pe care le-am corelat incluzand în cel html anumite biblioteci pentru bootstrap, anjular.js sau ajax şi de asemenea am folosit si stiluri de formatare css care sa formateze componentele din pagina.
+Am creat practic două fişiere, unul de tip .js şi un altul de tip .html, pe care le-am corelat incluzand în cel html anumite biblioteci pentru bootstrap, anjular.js sau ajax şi de asemenea am folosit si stiluri de formatare css care sa se ocupe de  stilurile componentelor din pagină.
 
-Ideea este să folosim 9 vectori cu anumite litere, (mentionate si pe site-ul de cursuri) care să simbolizeze cele 9 zaruri, având deci fiecare câte 6 feţe.  
+Ideea de bază constă în folosirea a 9 vectori avînd ca elemente anumite litere, (mentionate si pe site-ul de cursuri) care să simbolizeze cele 9 zaruri, având deci fiecare câte 6 feţe.  
 
 Realizarea proiectului constă în implementarea câtorva funcţii, spre exemplu: 
      o funcţie de generare de litere random cu care să se formeze cuvinte, 
