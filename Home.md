@@ -21,9 +21,23 @@ Funcționalitatea jocului va fi testată de către un utilizator fizic, care fol
 
 ### Detalii implementare
 
+Am creat practiv doua fisiere, unul de tip .js şi un altul de tip .html, pe care le-am corelat incluzand în cel html anumite biblioteci pentru bootstrap, anjular.js sau ajax şi de asemenea am folosit si stiluri de formatare css care sa formateze componentele din pagina.
+
+Ideea este să folosim 9 vectori cu anumite litere, (mentionate si pe site-ul de cursuri) care să simbolizeze cele 9 zaruri, având deci fiecare câte 6 feţe.  
+
+Realizarea proiectului constă în implementarea câtorva funcţii, spre exemplu: 
+     o funcţie de generare de litere random cu care să se formeze cuvinte, 
+     o funcţtie de verificare a cuvintelor (care practic parsează inputul primit de la jucatorul real şi verifică daca anumite variabile sunt sau nu setate, şi în funcţie de modificarea acestora decide dacă un cuvant este sau nu în conformitate cu cerinţele),
+     o functie prin care verificam valliditatea cuvintelor parsate, folosindu-ne de metoda GET, interogând astfel dicţionarul explicativ al limbiii române.
+       Pe parcursul acestei etape, trebuie avut în vedere si transformarea cuvintelor, şi anume, atunci când un       
+       jucător introduce un cuvant care conţine diacritice, pe feţele zarurilor vor apărea litere fără diactice,  
+       şi deci este nevoie de corelarea acestor informaţii şi de sincronizarea cuvintelor.
+
+
 _Limbaje de programare_: JavaScript și HTML.
 
 _IDE_: Microsoft Visual Studio 2015
+
 
 ### Document SDD
 
