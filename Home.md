@@ -34,7 +34,8 @@ Realizarea proiectului constă în implementarea câtorva funcţii, spre exemplu
 _Limbaje de programare_: JavaScript și HTML.
 
 _IDE_: Microsoft Visual Studio 2015 
-     (am ales Microsoft Visual Studio 2015 pentru ca oferă tool-uri mai interesante decât celelalte versiuni ale IDE-ului de la Microsoft. Cu toate acestea trebuie menţionat şi o posibilă problemă în ceea ce priveste compatibilitatea sistemului de operare cu ultima versiune, întrucât aceasta funţionează în cazul instalării pe Windows 10.)
+
+(am ales Microsoft Visual Studio 2015 pentru ca oferă tool-uri mai interesante decât celelalte versiuni ale IDE-ului de la Microsoft. Cu toate acestea trebuie menţionat şi o posibilă problemă în ceea ce priveste compatibilitatea sistemului de operare cu ultima versiune, întrucât aceasta funţionează în cazul instalării pe Windows 10.)
 
 
 ### Document SDD
