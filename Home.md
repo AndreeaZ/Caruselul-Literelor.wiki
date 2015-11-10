@@ -4,6 +4,7 @@
 
 * Raluca Buțacu - Team Leader
 * Nicolae Cudlenco - Tester
+* Cristian Mocanu - Dezvoltator
 * Luiza Pătru - Dezvoltator
 * Andreea Popescu - Business Analyst
 * Andreea Zorilă - Project Manager
